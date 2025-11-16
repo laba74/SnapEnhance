@@ -16,6 +16,82 @@
             "battery_optimization": "Battery Optimization",
             "display_over_other_apps": "Display Over Other Apps",
             "request_button": "Request"
+        },
+        "permissions_explanation": {
+            "title": "Permissions Information",
+            "description": "SnapEnhance uses additional permissions to enhance your Snapchat experience. Below is information about what permissions the app can use and why they may be beneficial.",
+            "continue_button": "Continue",
+            "categories": {
+                "core_functionality": "Core Functionality",
+                "media_features": "Media & Downloads",
+                "communication": "Messaging & Communication",
+                "location_features": "Location Features",
+                "system_integration": "System Integration"
+            },
+            "permissions": {
+                "internet": {
+                    "name": "Internet Access",
+                    "description": "Required for app updates, downloading media, and syncing features"
+                },
+                "network_state": {
+                    "name": "Network Information",
+                    "description": "Used to check connectivity status before downloading or syncing"
+                },
+                "location": {
+                    "name": "Location Access",
+                    "description": "Used by location spoofing and Better Location features to enhance Snapchat's map functionality"
+                },
+                "phone_state": {
+                    "name": "Phone State",
+                    "description": "Allows proper handling of calls and prevents interruptions during media operations"
+                },
+                "sms": {
+                    "name": "SMS Access",
+                    "description": "Used by certain Snapchat features that may interact with messaging"
+                },
+                "audio": {
+                    "name": "Microphone & Audio",
+                    "description": "Required for voice notes, call recorder, and audio message features"
+                },
+                "contacts": {
+                    "name": "Contacts",
+                    "description": "Used for friend list management and import/export features"
+                },
+                "camera": {
+                    "name": "Camera",
+                    "description": "Essential for taking snaps and using camera-related features"
+                },
+                "storage": {
+                    "name": "Storage Access",
+                    "description": "Required for downloading and saving media, managing files, and exporting data"
+                },
+                "system_settings": {
+                    "name": "System Settings",
+                    "description": "Used for app customization and system integration features"
+                },
+                "boot": {
+                    "name": "Boot Receiver",
+                    "description": "Enables background services and streak reminders after device restart"
+                },
+                "wallpaper": {
+                    "name": "Wallpaper",
+                    "description": "Used by certain UI customization features"
+                },
+                "call_logs": {
+                    "name": "Call Logs",
+                    "description": "Used for tracking call-related activities within Snapchat"
+                },
+                "battery": {
+                    "name": "Battery Optimization",
+                    "description": "Prevents the app from being killed in the background for reliable notifications and reminders"
+                }
+            },
+            "notice": {
+                "title": "Important Notice",
+                "privacy": "Not all permissions are required immediately. Many features work without these permissions - they are requested only when you use specific features that need them.",
+                "optional": "All permissions beyond the basic requirements are optional. You can choose which features to use and which permissions to grant based on your comfort level.",
+                "control": "You maintain full control over permissions through your device's settings and can revoke them at any time."
+            }
         }
     },
 

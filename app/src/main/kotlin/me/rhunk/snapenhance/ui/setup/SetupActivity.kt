@@ -31,6 +31,7 @@ import me.rhunk.snapenhance.common.ui.AppMaterialTheme
 import me.rhunk.snapenhance.ui.setup.screens.SetupScreen
 import me.rhunk.snapenhance.ui.setup.screens.impl.MappingsScreen
 import me.rhunk.snapenhance.ui.setup.screens.impl.PermissionsScreen
+import me.rhunk.snapenhance.ui.setup.screens.impl.PermissionsExplanationScreen
 import me.rhunk.snapenhance.ui.setup.screens.impl.PickLanguageScreen
 import me.rhunk.snapenhance.ui.setup.screens.impl.SaveFolderScreen
 
@@ -68,6 +69,9 @@ class SetupActivity : ComponentActivity() {
             }
             if (isFirstRun || hasRequirement(Requirements.MAPPINGS)) {
                 add(MappingsScreen().apply { route = "mappings" })
+            }
+            if (isFirstRun) {
+                add(PermissionsExplanationScreen().apply { route = "permissionsExplanation" })
             }
         }
 
